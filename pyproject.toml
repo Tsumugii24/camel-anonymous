@@ -3,9 +3,9 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "anonymous-agent"
+name = "camel-anonymous"
 version = "0.2.83a9"
-description = "Communicative Agents for AI Society Study"
+description = "camel-anonymous"
 authors = [{ name = "Anonymous" }]
 requires-python = ">=3.10,<3.15"
 readme = "README.md"

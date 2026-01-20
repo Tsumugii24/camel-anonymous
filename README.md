@@ -1,6 +1,6 @@
 # CAMEL: Communicative Agents for AI Society Study
 
-CAMEL is an open-source framework dedicated to finding the scaling laws of agents. We believe that studying these agents on a large scale offers valuable insights into their behaviors, capabilities, and potential risks. To facilitate research in this field, we implement and support various types of agents, tasks, prompts, models, and simulated environments.
+CAMEL is a framework dedicated to finding the scaling laws of agents. We believe that studying these agents on a large scale offers valuable insights into their behaviors, capabilities, and potential risks. To facilitate research in this field, we implement and support various types of agents, tasks, prompts, models, and simulated environments.
 
 ## Framework Design Principles
 
@@ -16,7 +16,7 @@ Agents maintain stateful memory, enabling them to perform multi-step interaction
 ### Code-as-Prompt
 Every line of code and comment serves as a prompt for agents. Code should be written clearly and readably, ensuring both humans and agents can interpret it effectively.
 
-## Why Use This Framework for Your Research?
+## Framework Advantage
 
 | Feature | Description |
 |:---|:---|

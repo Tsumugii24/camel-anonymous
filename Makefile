@@ -1,5 +1,5 @@
 print-%  : ; @echo $* = $($*)
-PROJECT_NAME   = camel
+PROJECT_NAME   = camel-anonymous
 COPYRIGHT      = "@ Anonymous. All Rights Reserved."
 PROJECT_PATH   = $(PROJECT_NAME)
 SHELL          = /bin/bash
